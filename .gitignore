@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# Logs
+*.log
+logs/
+dags/logs/
+scheduler.log
+webserver.log
+
+# Airflow stuff
+airflow.db
+airflow-webserver.pid
+unittests.cfg
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Docker / Compose
+*.pid
+*.sock
+*.tmp
+volumes/
+postgres-db-volume/
